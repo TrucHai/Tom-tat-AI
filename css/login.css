@@ -1,0 +1,433 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(135deg,#f8f9fa,#eef2ff);
+
+  overflow:hidden;
+
+  color:#1f2937;
+
+  position:relative;
+}
+
+/* =========================
+   BACKGROUND BLUR
+========================= */
+
+.bg-circle{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(90px);
+  z-index:-1;
+}
+
+.bg1{
+  width:320px;
+  height:320px;
+
+  background:#8b5cf6;
+
+  top:-100px;
+  left:-80px;
+
+  opacity:.22;
+}
+
+.bg2{
+  width:260px;
+  height:260px;
+
+  background:#6c2cf5;
+
+  bottom:-80px;
+  right:-60px;
+
+  opacity:.18;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.auth-container{
+  width:960px;
+  min-height:620px;
+
+  background:
+  rgba(255,255,255,.72);
+
+  backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,.45);
+
+  border-radius:32px;
+
+  overflow:hidden;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+
+  box-shadow:
+  0 25px 60px rgba(108,44,245,.12);
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.auth-left{
+  position:relative;
+
+  background:
+  linear-gradient(135deg,#6c2cf5,#8b5cf6);
+
+  padding:70px 55px;
+
+  color:white;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  overflow:hidden;
+}
+
+.auth-left::before{
+  content:"";
+
+  position:absolute;
+
+  width:360px;
+  height:360px;
+
+  border-radius:50%;
+
+  background:
+  rgba(255,255,255,.08);
+
+  top:-120px;
+  right:-100px;
+}
+
+.auth-left::after{
+  content:"";
+
+  position:absolute;
+
+  width:220px;
+  height:220px;
+
+  border-radius:50%;
+
+  background:
+  rgba(255,255,255,.05);
+
+  bottom:-80px;
+  left:-70px;
+}
+
+.logo{
+  font-size:34px;
+  font-weight:800;
+
+  margin-bottom:24px;
+
+  position:relative;
+  z-index:2;
+}
+
+.auth-left h1{
+  font-size:46px;
+  line-height:1.2;
+
+  margin-bottom:18px;
+
+  position:relative;
+  z-index:2;
+}
+
+.auth-left p{
+  font-size:15px;
+  line-height:1.9;
+
+  opacity:.92;
+
+  position:relative;
+  z-index:2;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.auth-right{
+  padding:55px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+/* =========================
+   TABS
+========================= */
+
+.tabs{
+  display:flex;
+
+  background:#f3f4f6;
+
+  padding:5px;
+
+  border-radius:18px;
+
+  margin-bottom:35px;
+}
+
+.tabs button{
+  flex:1;
+
+  border:none;
+  outline:none;
+
+  background:transparent;
+
+  padding:14px;
+
+  border-radius:14px;
+
+  font-size:14px;
+  font-weight:700;
+
+  color:#6b7280;
+
+  cursor:pointer;
+
+  transition:.25s;
+}
+
+.tabs .active{
+  background:
+  linear-gradient(135deg,#6c2cf5,#8b5cf6);
+
+  color:white;
+
+  box-shadow:
+  0 8px 22px rgba(108,44,245,.25);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form{
+  display:flex;
+  flex-direction:column;
+
+  gap:18px;
+}
+
+.form h2{
+  font-size:30px;
+  color:#111827;
+}
+
+.form p{
+  font-size:14px;
+  color:#6b7280;
+
+  margin-top:-6px;
+  margin-bottom:8px;
+}
+
+/* =========================
+   INPUT
+========================= */
+
+.form input{
+  width:100%;
+
+  border:none;
+
+  background:#f9fafb;
+
+  border:1px solid #e5e7eb;
+
+  padding:17px 18px;
+
+  border-radius:18px;
+
+  font-size:14px;
+
+  outline:none;
+
+  transition:.25s;
+}
+
+.form input:focus{
+  border-color:#6c2cf5;
+
+  background:white;
+
+  box-shadow:
+  0 0 0 4px rgba(108,44,245,.12);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.auth-btn{
+  margin-top:10px;
+
+  border:none;
+
+  padding:16px;
+
+  border-radius:999px;
+
+  background:
+  linear-gradient(135deg,#6c2cf5,#8b5cf6);
+
+  color:white;
+
+  font-size:15px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+  box-shadow:
+  0 12px 28px rgba(108,44,245,.22);
+}
+
+.auth-btn:hover{
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 18px 35px rgba(108,44,245,.32);
+}
+
+/* =========================
+   TEXT BOTTOM
+========================= */
+
+.bottom-text{
+  margin-top:16px;
+
+  text-align:center;
+
+  font-size:13px;
+
+  color:#6b7280;
+}
+
+.bottom-text span{
+  color:#6c2cf5;
+
+  font-weight:700;
+
+  cursor:pointer;
+}
+
+/* =========================
+   HIDDEN
+========================= */
+
+.hidden{
+  display:none;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+  .auth-container{
+    width:94%;
+
+    grid-template-columns:1fr;
+  }
+
+  .auth-left{
+    padding:50px 35px;
+  }
+
+  .auth-right{
+    padding:40px 28px;
+  }
+
+  .auth-left h1{
+    font-size:36px;
+  }
+
+}
+.hidden { display: none; }
+.auth-container { display: flex; font-family: 'Inter', sans-serif; }
+.auth-left { flex: 1; padding: 40px; }
+.auth-right { flex: 1; padding: 40px; }
+.tabs button.active { font-weight: bold; }
+.auth-btn { margin-top: 10px; padding: 10px; cursor: pointer; }
+
+.avatar-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.user-menu {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+/* Tối ưu hóa cho điện thoại */
+@media (max-width: 768px) {
+    /* Cho phép container tự do theo chiều cao */
+    .auth-container {
+        display: flex;
+        flex-direction: column; /* Chuyển thành dạng cột dọc */
+        width: 95% !important;
+        min-height: auto; /* Không ép chiều cao cố định */
+        height: auto;
+        margin: 20px auto;
+        overflow: visible;
+    }
+
+    /* Ẩn phần trang trí bên trái nếu cần để tiết kiệm diện tích */
+    .auth-left {
+        display: none; /* Hoặc giảm padding xuống */
+    }
+
+    /* Làm form rộng ra */
+    .auth-right {
+        padding: 30px 20px;
+    }
+
+    .form input {
+        padding: 14px 16px; /* Giảm padding một chút để không chiếm quá nhiều chỗ */
+    }
+
+    .auth-btn {
+        padding: 14px;
+    }
+}

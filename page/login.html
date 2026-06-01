@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - AI Summarizer</title>
+
+  <link rel="stylesheet" href="../css/login.css">
+  
+  <link rel="stylesheet" href="../css/profile.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="auth-container">
+
+  <div class="auth-left">
+    <div class="logo">AI Summarizer</div>
+    <h1>Tóm tắt tài liệu bằng AI</h1>
+    <p>
+      Hỗ trợ PDF, DOCX, TXT với tốc độ nhanh,
+      giao diện hiện đại và công nghệ AI thông minh.
+    </p>
+  </div>
+
+  <div class="auth-right">
+
+    <div class="tabs">
+      <button id="loginTab" class="active">Đăng nhập</button>
+      <button id="registerTab">Đăng ký</button>
+    </div>
+
+    <div id="msgBox" class="message" style="margin-bottom: 20px; display: none;"></div>
+
+    <div id="loginForm" class="form">
+      <h2>Xin chào 👋</h2>
+      <p>Đăng nhập để tiếp tục</p>
+
+      <div class="form-group" style="margin-bottom: 15px;">
+        <input type="text" id="loginUsername" placeholder="Tên đăng nhập" required style="width: 100%; box-sizing: border-box;">
+      </div>
+
+      <div class="form-group" style="position: relative; margin-bottom: 20px;">
+        <input type="password" id="loginPassword" placeholder="Mật khẩu" required style="padding-right: 40px; width: 100%; box-sizing: border-box;">
+        <span class="toggle-password" onclick="togglePasswordVisibility('loginPassword')" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); cursor: pointer; opacity: 0.6; user-select: none;">👁️</span>
+      </div>
+
+      <button class="auth-btn" id="btnLoginSubmit" onclick="login()">Đăng nhập</button>
+
+      <div class="bottom-text">
+        Chưa có tài khoản? <span onclick="showRegister()">Đăng ký ngay</span>
+      </div>
+    </div>
+
+    <div id="registerForm" class="form hidden">
+      <h2>Tạo tài khoản ✨</h2>
+      <p>Đăng ký để sử dụng AI Summarizer</p>
+
+      <div class="form-group" style="margin-bottom: 15px;">
+        <input type="text" id="registerUsername" placeholder="Tên đăng nhập" required style="width: 100%; box-sizing: border-box;">
+      </div>
+
+      <div class="form-group" style="margin-bottom: 15px;">
+        <input type="email" id="registerEmail" placeholder="Email" required style="width: 100%; box-sizing: border-box;">
+      </div>
+
+      <div class="form-group" style="position: relative; margin-bottom: 20px;">
+        <input type="password" id="registerPassword" placeholder="Mật khẩu (Tối thiểu 6 ký tự)" required style="padding-right: 40px; width: 100%; box-sizing: border-box;">
+        <span class="toggle-password" onclick="togglePasswordVisibility('registerPassword')" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); cursor: pointer; opacity: 0.6; user-select: none;">👁️</span>
+      </div>
+
+      <button class="auth-btn" id="btnRegisterSubmit" onclick="register()">Đăng ký</button>
+
+      <div class="bottom-text">
+        Đã có tài khoản? <span onclick="showLogin()">Đăng nhập</span>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="../js/login.js"></script>
+
+</body>
+</html>

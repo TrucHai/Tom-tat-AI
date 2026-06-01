@@ -1,0 +1,384 @@
+/* css/profile.css */
+/* =========================================================================
+   GENERAL STYLES
+   ========================================================================= */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* Màu nền xám xanh nhạt dịu mắt hơn */
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 550px; /* Bóp nhỏ lại một chút để form nhìn cân đối, đặc biệt trên PC */
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* =========================================================================
+   TOPBAR NAVIGATION
+   ========================================================================= */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.btn-back {
+    text-decoration: none;
+    background: #64748b;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px; /* Tăng bo góc mịn hơn */
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-back:hover {
+    background: #475569;
+    transform: translateX(-2px); /* Hiệu ứng dịch nhẹ khi rê chuột vào */
+}
+
+/* =========================================================================
+   PROFILE & FORM CARDS (Khớp đổ bóng và bo góc ảnh mẫu)
+   ========================================================================= */
+.profile-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px; /* Bo góc tròn trịa cực sang theo style hiện đại */
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05); /* Đổ bóng mịn màng hơn */
+    text-align: center;
+    margin-bottom: 25px;
+    border: 1px solid #f1f5f9; /* Viền mờ chống lóa */
+}
+
+.profile-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #7c3aed; /* Đổi sang màu tím sáng nhẹ tôn avatar hơn */
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2);
+}
+
+.profile-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 6px 0;
+}
+
+.profile-email {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* =========================================================================
+   FORM INPUTS & LABELS
+   ========================================================================= */
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 24px;
+    text-align: left;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative; /* Dùng để định vị icon mắt ẩn hiện nếu có làm */
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px; /* Tăng padding dọc cho input cao ráo hơn */
+    border: 1.5px solid #cbd5e1; /* Đường viền sắc nét */
+    border-radius: 10px; /* Bo góc input mượt mà */
+    font-size: 14px;
+    color: #1e293b;
+    background-color: #fff;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+/* Hiệu ứng Focus chuẩn chỉnh y hệt ảnh */
+.form-group input:focus {
+    outline: none;
+    border-color: #6b21a8; /* Màu tím viền khi gõ */
+    box-shadow: 0 0 0 4px rgba(107, 33, 168, 0.15); /* Quầng sáng tím lan tỏa */
+}
+
+/* Tinh chỉnh placeholder mờ nghệ thuật */
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+/* =========================================================================
+   BUTTON SUBMIT (Màu tím đậm chuẩn theo ảnh mẫu)
+   ========================================================================= */
+.btn-submit {
+    background: #6b21a8; /* Đúng màu tím đậm chủ đạo của bạn */
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(107, 33, 168, 0.25); /* Tạo hiệu ứng nổi đổ bóng tím */
+    transition: all 0.2s ease;
+}
+
+.btn-submit:hover {
+    background: #581c87; /* Tím sẫm hơn khi di chuột */
+    transform: translateY(-1px); /* Nút nhấc nhẹ lên tạo tương tác sinh động */
+    box-shadow: 0 6px 16px rgba(107, 33, 168, 0.35);
+}
+
+.btn-submit:active {
+    transform: translateY(1px); /* Hiệu ứng lún xuống khi nhấn chuột */
+}
+
+/* =========================================================================
+   MESSAGES BOX (Hộp thông báo kết quả)
+   ========================================================================= */
+.message {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    display: none;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* Hộp thông báo Đổi mật khẩu thành công (Màu xanh lá) */
+.message.success {
+    background-color: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* Hộp thông báo Lỗi (Màu đỏ giống hệt ảnh bạn chụp) */
+.message.error {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+/* Container bọc quanh avatar định hình kích thước gốc */
+.avatar-container {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 16px auto;
+    cursor: pointer;
+    border-radius: 50%;
+    overflow: hidden; /* Giữ mọi thứ bên trong không bị tràn ra ngoài vòng tròn */
+    border: 4px solid #7c3aed; /* Viền tím bao quanh */
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2);
+}
+
+/* Ảnh avatar lấp đầy container */
+.profile-avatar {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    display: block;
+    margin: 0 !important;
+    border: none !important; /* Bỏ viền cũ của ảnh đi vì container đã có viền */
+}
+
+/* Lớp phủ đen mờ bo tròn, ẩn đi mặc định */
+.avatar-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Màu đen mờ */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    opacity: 0; /* Ẩn đi */
+    transition: opacity 0.2s ease; /* Hiệu ứng mượt mà */
+    border-radius: 50%;
+}
+
+/* Khi di chuột vào container -> Hiện lớp phủ lên */
+.avatar-container:hover .avatar-overlay {
+    opacity: 1;
+}
+/* Khối bọc ô input và con mắt để định vị vị trí tương đối */
+.password-input-group {
+    position: relative;
+    width: 100%;
+}
+
+/* Thừa ra khoảng trống bên phải ô input để không bị chữ đè lên icon */
+.password-input-group input {
+    padding-right: 40px !important; 
+}
+
+/* Định vị icon con mắt nằm tuyệt đối ở góc phải giữa ô input */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 16px;
+    user-select: none; /* Ngăn người dùng vô tình bôi đen icon con mắt */
+    opacity: 0.6;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+/* Tăng độ sáng khi di chuột vào con mắt */
+.toggle-password:hover {
+    opacity: 1;
+}
+
+/* Hiệu ứng thu nhỏ nhẹ khi bấm chuột vào */
+.toggle-password:active {
+    transform: translateY(-50%) scale(0.85);
+}
+/* =========================================================================
+   BỔ SUNG RESPONSIVE RIÊNG FOR TRANG PROFILE (TRANG CÁ NHÂN)
+   ========================================================================= */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    /* Giữ cố định kích thước khối bọc avatar không cho nó đẩy chữ */
+    .avatar-container {
+        position: relative;
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 15px auto; /* Căn giữa */
+        border-radius: 50%;
+        overflow: hidden;
+    }
+
+    /* Ép ảnh avatar luôn khít vòng tròn */
+    .profile-avatar {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Ép lớp phủ "Thay ảnh" nằm ẩn đúng vị trí tuyệt đối bên trong ảnh */
+    .avatar-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.5);
+        color: #fff;
+        font-size: 12px;
+        opacity: 0; /* Hiện lên khi di chuột hoặc chạm */
+        transition: opacity 0.2s ease;
+    }
+
+    /* Khi chạm vào khu vực avatar thì hiện chữ Thay ảnh lên */
+    .avatar-container:hover .avatar-overlay {
+        opacity: 1;
+    }
+}
+/* DARK MODE */
+/* ========================================
+   DARK MODE - PROFILE PAGE
+======================================== */
+
+body.dark-mode {
+    background: linear-gradient(135deg, #0f172a, #111827);
+    color: #f9fafb;
+}
+
+/* CARD */
+body.dark-mode .profile-card {
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* TITLE */
+body.dark-mode h1,
+body.dark-mode .section-title,
+body.dark-mode .profile-name {
+    color: #f9fafb;
+}
+
+/* EMAIL */
+body.dark-mode .profile-email {
+    color: #cbd5e1;
+}
+
+/* INPUT */
+body.dark-mode input {
+    background: #111827;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* PLACEHOLDER */
+body.dark-mode input::placeholder {
+    color: #94a3b8;
+}
+
+/* LABEL */
+body.dark-mode label {
+    color: #e5e7eb;
+}
+
+/* BACK BUTTON */
+body.dark-mode .btn-back {
+    background: #6c2cf5;
+    color: white;
+}
+
+/* PASSWORD ICON */
+body.dark-mode .toggle-password {
+    color: #cbd5e1;
+}
+
+/* MESSAGE */
+body.dark-mode .message {
+    color: white;
+}

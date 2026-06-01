@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  margin: 0;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 24px;
+  color: #6c2cf5;
+  margin: 0;
+}
+
+/* BUTTON */
+.btn {
+  background: #6c2cf5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #5a22d4;
+  transform: translateY(-1px);
+}
+
+/* CARD */
+/* CSS bổ sung trực tiếp để bạn không cần sửa file history.css ngay */
+    .card { position: relative; padding-bottom: 40px; margin-bottom: 20px; border: 1px solid #e5e7eb; padding: 15px; border-radius: 8px; background: #fff;}
+    .text-container { max-height: 80px; overflow: hidden; transition: max-height 0.3s ease; position: relative; white-space: pre-wrap; font-size: 14px; color: #4b5563;}
+    .text-container.expanded { max-height: none; }
+    .btn-toggle { color: #2563eb; cursor: pointer; font-size: 13px; font-weight: 600; margin-top: 5px; display: inline-block; }
+    .card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px dashed #e5e7eb; padding-top: 10px; font-size: 12px; color: #9ca3af; }
+    .btn-action { background: none; border: none; cursor: pointer; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; }
+    .btn-copy { color: #10b981; }
+    .btn-delete { color: #ef4444; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .btn-back { text-decoration: none; background: #4b5563; color: white; padding: 8px 16px; border-radius: 6px; font-size: 14px; }
+    /* Tối ưu cho Mobile */
+@media (max-width: 600px) {
+    .container {
+        margin: 20px 10px; /* Giảm margin để tận dụng không gian màn hình */
+        padding: 10px;
+    }
+
+    .topbar {
+        flex-direction: column; /* Xếp dọc các phần tử ở topbar */
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .btn-back {
+        text-align: center;
+        display: block;
+    }
+
+    .card {
+        padding: 20px; /* Tăng padding để card không bị dính chữ */
+    }
+
+    .text-container {
+        font-size: 15px; /* Tăng size chữ lên một chút cho dễ đọc */
+        line-height: 1.6;
+    }
+
+    .card-footer {
+        flex-direction: row; /* Giữ footer hàng ngang */
+        font-size: 13px;
+    }
+}
+/* ========================================
+   DARK MODE - HISTORY PAGE
+======================================== */
+
+body.dark-mode {
+    background: linear-gradient(135deg, #0f172a, #111827);
+    color: #f9fafb;
+}
+
+/* CONTAINER */
+body.dark-mode .container {
+    color: #f9fafb;
+}
+
+/* TOPBAR */
+body.dark-mode .topbar h1 {
+    color: #f9fafb;
+}
+
+/* CARD */
+body.dark-mode .card {
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* TEXT */
+body.dark-mode .text-container {
+    color: #e5e7eb;
+}
+
+/* LABEL */
+body.dark-mode .label {
+    color: #f9fafb !important;
+}
+
+/* TIME */
+body.dark-mode .time {
+    color: #cbd5e1;
+}
+
+/* FOOTER */
+body.dark-mode .card-footer {
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+/* BUTTON BACK */
+body.dark-mode .btn-back {
+    background: #6c2cf5;
+    color: white;
+}
+
+/* TOGGLE TEXT */
+body.dark-mode .btn-toggle {
+    color: #a78bfa;
+}
+
+/* COPY BUTTON */
+body.dark-mode .btn-copy {
+    background: #2563eb;
+    color: white;
+}
+
+/* DELETE BUTTON */
+body.dark-mode .btn-delete {
+    background: #dc2626;
+    color: white;
+}
+
+/* EMPTY */
+body.dark-mode .empty {
+    color: #cbd5e1 !important;
+}
