@@ -3,7 +3,7 @@ const originalDisplay = document.getElementById("original");
 const summaryDisplay = document.getElementById("summary");
 const inputText = document.getElementById("inputText");
 
-const API_URL = "http://192.168.0.106:3000";
+const API_URL = "http://192.168.0.104:3000";
 
 let currentText = "";
 let isLoading = false;
